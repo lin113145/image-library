@@ -1,0 +1,101 @@
+{
+  "id": "MUSIC-001",
+  "name": "青春校园与治愈流行音乐",
+  "category": "音频素材",
+  "subcategory": "背景音乐",
+  "provider": "URUSAI",
+  "source_note": "歌曲名、版本、时长据用户截图；链接按用户提供原文保存。氛围和用途为建议，未试听或验证链接及使用授权。",
+  "items": [
+    {
+      "id": "AUD-000001",
+      "title": "晴天",
+      "artist_version": "RyaVocal（原唱：周杰伦）",
+      "duration": "4:30",
+      "url": "https://i.urusai.cc/rw3Ll.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "青春",
+        "校园",
+        "怀旧",
+        "暗恋"
+      ],
+      "suggested_uses": [
+        "校园开场白",
+        "青春回忆"
+      ]
+    },
+    {
+      "id": "AUD-000002",
+      "title": "笑忘歌",
+      "artist_version": "五月天",
+      "duration": "4:14",
+      "url": "https://i.urusai.cc/rpxNB.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "青春",
+        "友情",
+        "成长",
+        "怀旧"
+      ],
+      "suggested_uses": [
+        "校园群像",
+        "毕业回忆"
+      ]
+    },
+    {
+      "id": "AUD-000003",
+      "title": "有何不可",
+      "artist_version": "许嵩",
+      "duration": "4:01",
+      "url": "https://i.urusai.cc/C4HmY.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "甜蜜",
+        "轻松",
+        "恋爱",
+        "青春"
+      ],
+      "suggested_uses": [
+        "恋爱日常",
+        "人物主页"
+      ]
+    },
+    {
+      "id": "AUD-000004",
+      "title": "棉花糖",
+      "artist_version": "至上励合",
+      "duration": "3:48",
+      "url": "https://i.urusai.cc/RjBnm.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "甜蜜",
+        "浪漫",
+        "轻快"
+      ],
+      "suggested_uses": [
+        "告白",
+        "甜宠",
+        "校园恋爱"
+      ]
+    },
+    {
+      "id": "AUD-000005",
+      "title": "稻香（治愈版）",
+      "artist_version": "周杰伦、街道办GDC 欧阳耀莹（截图文件名标注）",
+      "duration": "2:00",
+      "url": "https://i.urusai.cc/BJ9pY.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "治愈",
+        "乡野",
+        "怀旧",
+        "温暖"
+      ],
+      "suggested_uses": [
+        "田园生活",
+        "日记",
+        "温馨开场"
+      ]
+    }
+  ]
+}
