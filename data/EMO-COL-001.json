@@ -3,7 +3,7 @@
   "name": "猫猫聊天表情包·第一批",
   "category": "表情包素材",
   "provider": "URUSAI",
-  "count": 18,
+  "count": 15,
   "source_note": "按用户截图与有序链接登记；名称为经用户同意的语义化命名，非原始文件名。细小文案、GIF动作及直链加载未独立验证。调用条件为建议，须服从角色性格、关系及实际情境。",
   "items": [
     {
@@ -133,20 +133,6 @@
       "avoid_context": "严肃交流"
     },
     {
-      "id": "EMO-000010",
-      "name": "彩虹光效猫猫",
-      "emotion": "情绪爆发",
-      "url": "https://i.urusai.cc/RAw0y.jpg",
-      "format": "jpg",
-      "description": "猫咪居中，背景为多彩放射光效，可见粗口式英文及模糊中文。",
-      "meaning": "烦躁、崩溃、夸张吐槽",
-      "trigger_context": "遇到离谱小事或熟人玩梗",
-      "intensity": "高",
-      "suitable_relationships": "熟悉朋友、能接受粗口的恋人",
-      "suitable_personalities": "暴躁、抽象、吐槽型",
-      "avoid_context": "正式交流、真实危机、对粗口敏感者"
-    },
-    {
       "id": "EMO-000011",
       "name": "猫猫敬礼",
       "emotion": "回应",
@@ -159,34 +145,6 @@
       "suitable_relationships": "朋友、熟人、恋人",
       "suitable_personalities": "幽默、乖巧、反差萌",
       "avoid_context": "严肃命令或需要明确确认的重要事项"
-    },
-    {
-      "id": "EMO-000012",
-      "name": "I'm fine. Fuck you. A",
-      "emotion": "生气",
-      "url": "https://i.urusai.cc/3q8SX.jpg",
-      "format": "jpg",
-      "description": "猫咪坐在室内，叠有 I'm fine 与 Fuck you 英文。",
-      "meaning": "嘴硬、反讽、不爽、粗口互怼",
-      "trigger_context": "熟人互损、假装平静地表达不满",
-      "intensity": "高",
-      "suitable_relationships": "明确接受粗口互怼的熟人",
-      "suitable_personalities": "毒舌、傲娇、冷幽默",
-      "avoid_context": "陌生人、正式交流、真实冲突"
-    },
-    {
-      "id": "EMO-000013",
-      "name": "I'm fine. Fuck you. B",
-      "emotion": "生气",
-      "url": "https://i.urusai.cc/pPiBH.jpg",
-      "format": "jpg",
-      "description": "橘白猫在蓝色织物旁，叠有相近英文粗口文案。",
-      "meaning": "不爽、嘴硬、反讽",
-      "trigger_context": "朋友互怼或对小事假装生气",
-      "intensity": "高",
-      "suitable_relationships": "明确接受粗口互怼的熟人",
-      "suitable_personalities": "毒舌、傲娇、搞怪",
-      "avoid_context": "陌生人、正式交流、真实冲突"
     },
     {
       "id": "EMO-000014",
