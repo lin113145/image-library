@@ -1,0 +1,536 @@
+{
+  "id": "COL-000001",
+  "name": "蓝色手账系列",
+  "category": "美化素材",
+  "provider": "URUSAI",
+  "description": "低饱和蓝白配色、韩系手账、清新文艺、治愈拼贴及轻复古风格的同批素材。",
+  "count": 18,
+  "source_note": "按用户提供的长截图及有序链接对应登记；描述依据截图，链接未逐一独立验证，原图尺寸、透明通道、韩文含义及花卉品种未核实。推荐用途属于设计建议。",
+  "subcategories": [
+    "花卉装饰",
+    "文字贴纸",
+    "相框装饰",
+    "风景贴纸",
+    "动物装饰"
+  ],
+  "items": [
+    {
+      "id": "IMG-000002",
+      "name": "蓝色小花蝴蝶结花束",
+      "subcategory": "花卉装饰",
+      "description": "多枝淡蓝小花疏朗聚拢，细长绿色花茎向下延伸，浅白蝴蝶结束起，纵向轮廓轻盈。",
+      "colors": "雾霾蓝、米白、灰绿",
+      "styles_and_moods": "韩系花艺、自然清新、温柔浪漫",
+      "applicable_themes": [
+        "校园",
+        "恋爱",
+        "花店",
+        "田园"
+      ],
+      "applicable_components": [
+        "人物介绍",
+        "书信",
+        "日记",
+        "状态栏"
+      ],
+      "recommended_usage": "卡片侧边或下角，保留完整花茎，不遮挡正文",
+      "keywords": [
+        "蓝花",
+        "小花束",
+        "丝带",
+        "植物",
+        "竖向装饰"
+      ],
+      "url": "https://i.urusai.cc/PMY5e.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000003",
+      "name": "蓝色格纹胶带韩文便签",
+      "subcategory": "文字贴纸",
+      "description": "略倾斜的蓝色纸片，浅色手写韩文，顶部蓝白格纹胶带，模拟粘贴留言。",
+      "colors": "灰蓝、浅蓝、白",
+      "styles_and_moods": "韩系文具、手写拼贴、文艺",
+      "applicable_themes": [
+        "校园",
+        "少女日记",
+        "恋爱"
+      ],
+      "applicable_components": [
+        "心情卡",
+        "开场白",
+        "个人主页"
+      ],
+      "recommended_usage": "放在信息卡旁，不叠加正文；韩文语义未核实",
+      "keywords": [
+        "韩文",
+        "便签",
+        "格纹胶带",
+        "纸张",
+        "留言"
+      ],
+      "url": "https://i.urusai.cc/zyAVW.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000004",
+      "name": "蓝天白云三格复古胶卷",
+      "subcategory": "相框装饰",
+      "description": "略倾斜的黑色胶卷框内纵向排列三幅蓝天白云照片，边缘有胶片齿孔。",
+      "colors": "天蓝、云白、黑",
+      "styles_and_moods": "复古摄影、青春纪实",
+      "applicable_themes": [
+        "校园",
+        "旅行",
+        "毕业",
+        "摄影社"
+      ],
+      "applicable_components": [
+        "人物档案",
+        "相册",
+        "海报"
+      ],
+      "recommended_usage": "作为侧边视觉重心，内部已有照片",
+      "keywords": [
+        "胶卷",
+        "三格照片",
+        "天空",
+        "白云",
+        "夏日",
+        "回忆"
+      ],
+      "url": "https://i.urusai.cc/NiIuc.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000005",
+      "name": "海岸花草风景拍立得",
+      "subcategory": "风景贴纸",
+      "description": "纸质照片风格的海岸图，远处蓝色海面，近处绿植与细小花草，顶部有胶带式装饰。",
+      "colors": "海蓝、草绿、米白",
+      "styles_and_moods": "自然摄影、旅行手账",
+      "applicable_themes": [
+        "海滨",
+        "夏日",
+        "校园",
+        "度假"
+      ],
+      "applicable_components": [
+        "朋友圈",
+        "场景介绍",
+        "旅行日志"
+      ],
+      "recommended_usage": "作为独立插图或拼贴照片，保持比例",
+      "keywords": [
+        "海岸",
+        "大海",
+        "野花",
+        "草地",
+        "拍立得"
+      ],
+      "url": "https://i.urusai.cc/j6G94.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000006",
+      "name": "淡蓝色绣球风格花束",
+      "subcategory": "花卉装饰",
+      "description": "大量淡蓝小花密集组成饱满圆形花冠，绿色枝茎垂落，以白色蝴蝶结束起；品种未核实。",
+      "colors": "浅蓝、白、植物绿",
+      "styles_and_moods": "清新花艺、浪漫手账",
+      "applicable_themes": [
+        "恋爱",
+        "花店",
+        "婚礼",
+        "生日"
+      ],
+      "applicable_components": [
+        "信件",
+        "好感度",
+        "礼物",
+        "纪念日"
+      ],
+      "recommended_usage": "可作为较大主体装饰，保留花冠轮廓",
+      "keywords": [
+        "绣球风格",
+        "蓝花",
+        "圆形花冠",
+        "丝带",
+        "礼物"
+      ],
+      "url": "https://i.urusai.cc/gKQDm.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000007",
+      "name": "蓝色花卉韩文留言纸",
+      "subcategory": "文字贴纸",
+      "description": "浅蓝色便签带手写韩文，边缘搭配小簇蓝花，形成花朵与留言纸拼贴。",
+      "colors": "淡蓝、灰蓝、绿",
+      "styles_and_moods": "韩系手账、植物拼贴",
+      "applicable_themes": [
+        "恋爱",
+        "校园书信",
+        "花店"
+      ],
+      "applicable_components": [
+        "书信",
+        "心情卡",
+        "人物介绍"
+      ],
+      "recommended_usage": "边角点缀，不当作空白输入框；韩文语义未核实",
+      "keywords": [
+        "韩文",
+        "蓝花",
+        "留言",
+        "书信",
+        "文艺"
+      ],
+      "url": "https://i.urusai.cc/ibYhQ.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000008",
+      "name": "海景窗边生活照片",
+      "subcategory": "风景贴纸",
+      "description": "从室内窗边向外望的海景，浅色窗帘、窗框或栏杆构成前景，远处蓝色海面与天空。",
+      "colors": "海蓝、奶油白、浅灰",
+      "styles_and_moods": "生活摄影、自然光、安静度假",
+      "applicable_themes": [
+        "海滨住宅",
+        "酒店",
+        "恋爱",
+        "慢生活"
+      ],
+      "applicable_components": [
+        "朋友圈",
+        "居所介绍",
+        "日记",
+        "相册"
+      ],
+      "recommended_usage": "作为生活场景照片，不拉伸",
+      "keywords": [
+        "海景房",
+        "窗户",
+        "窗帘",
+        "阳台",
+        "大海"
+      ],
+      "url": "https://i.urusai.cc/DHE3u.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000009",
+      "name": "Good Things Take Time 励志便签",
+      "subcategory": "文字贴纸",
+      "description": "米白不规则纸质便签，黑色手写英文 Good Things Take Time，下方小爱心。",
+      "colors": "奶油白、米灰、黑",
+      "styles_and_moods": "极简文具、暖调手账",
+      "applicable_themes": [
+        "成长",
+        "学习",
+        "治愈",
+        "经营"
+      ],
+      "applicable_components": [
+        "个人主页",
+        "任务面板",
+        "成长进度"
+      ],
+      "recommended_usage": "用于标语或落款，避免覆盖原文",
+      "keywords": [
+        "英文励志",
+        "慢慢来",
+        "成长",
+        "时间",
+        "爱心"
+      ],
+      "url": "https://i.urusai.cc/tK59f.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000010",
+      "name": "蓝胶带英文手写便签",
+      "subcategory": "文字贴纸",
+      "description": "米白纸片带轻微褶皱感，顶部蓝色胶带，手写 Good things take time 及爱心。",
+      "colors": "米白、灰蓝、黑",
+      "styles_and_moods": "复古文具、生活拼贴",
+      "applicable_themes": [
+        "校园",
+        "学习养成",
+        "日记"
+      ],
+      "applicable_components": [
+        "书桌",
+        "照片墙",
+        "手账页面"
+      ],
+      "recommended_usage": "模拟真实粘贴纸片，避免叠字",
+      "keywords": [
+        "蓝胶带",
+        "英文便签",
+        "励志",
+        "手写",
+        "书桌"
+      ],
+      "url": "https://i.urusai.cc/2lTNm.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000011",
+      "name": "Keep Going 空白拍立得相框",
+      "subcategory": "相框装饰",
+      "description": "略倾斜的白色拍立得相框，中间大面积空白，下边框有 Keep going 字样及小装饰。",
+      "colors": "白、浅灰、黑",
+      "styles_and_moods": "极简摄影相框、轻复古",
+      "applicable_themes": [
+        "校园",
+        "旅行",
+        "人物档案"
+      ],
+      "applicable_components": [
+        "照片展示",
+        "相册",
+        "纪念页"
+      ],
+      "recommended_usage": "嵌入照片前核实中间透明度，保持比例",
+      "keywords": [
+        "空白相框",
+        "拍立得",
+        "照片边框",
+        "Keep Going"
+      ],
+      "url": "https://i.urusai.cc/u9xT6.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000012",
+      "name": "灰白色层叠花瓣单枝花",
+      "subcategory": "花卉装饰",
+      "description": "浅灰白花瓣层叠形成饱满花朵，下方一截绿茎，具有植物标本感；花种未核实。",
+      "colors": "灰白、银灰、灰绿",
+      "styles_and_moods": "冷淡花艺、淡雅植物拼贴",
+      "applicable_themes": [
+        "清冷人物",
+        "恋爱",
+        "书信"
+      ],
+      "applicable_components": [
+        "人物档案",
+        "分隔装饰",
+        "状态栏"
+      ],
+      "recommended_usage": "用于角落，避免与同色背景融为一体",
+      "keywords": [
+        "白花",
+        "单枝花",
+        "层叠花瓣",
+        "清冷",
+        "淡雅"
+      ],
+      "url": "https://i.urusai.cc/Uzc3p.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000013",
+      "name": "浅蓝色梦幻蝴蝶",
+      "subcategory": "动物装饰",
+      "description": "展开双翼的浅蓝蝴蝶，左右对称，翅面有柔和深浅变化。",
+      "colors": "浅蓝、冰蓝、淡灰白",
+      "styles_and_moods": "梦幻自然、轻盈少女手账",
+      "applicable_themes": [
+        "校园",
+        "恋爱",
+        "童话",
+        "轻幻想"
+      ],
+      "applicable_components": [
+        "角标",
+        "标题",
+        "好感度组件"
+      ],
+      "recommended_usage": "小面积点缀，与花束搭配，避免重复堆叠",
+      "keywords": [
+        "蝴蝶",
+        "翅膀",
+        "飞舞",
+        "梦幻",
+        "角标"
+      ],
+      "url": "https://i.urusai.cc/bi0rN.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000014",
+      "name": "米白韩文手写爱心便签",
+      "subcategory": "文字贴纸",
+      "description": "米白不规则纸片排列黑色手写韩文，带小爱心，具有私人留言感。",
+      "colors": "米白、浅灰、黑",
+      "styles_and_moods": "韩系文具、简约手写",
+      "applicable_themes": [
+        "暗恋",
+        "日常恋爱",
+        "书信"
+      ],
+      "applicable_components": [
+        "人物照片旁",
+        "恋爱档案",
+        "纪念日"
+      ],
+      "recommended_usage": "作为装饰，韩文语义未核实，不当作剧情留言",
+      "keywords": [
+        "韩文",
+        "纸条",
+        "爱心",
+        "暗恋",
+        "私人日记"
+      ],
+      "url": "https://i.urusai.cc/UZfhp.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000015",
+      "name": "蓝天白云爱心照片相框",
+      "subcategory": "相框装饰",
+      "description": "心形浅灰白边框内展示蓝天白云照片，浪漫的摄影拼贴。",
+      "colors": "天蓝、云白、银灰",
+      "styles_and_moods": "青春浪漫、治愈手账",
+      "applicable_themes": [
+        "校园恋爱",
+        "情侣",
+        "纪念日"
+      ],
+      "applicable_components": [
+        "好感度",
+        "情侣档案",
+        "告白页"
+      ],
+      "recommended_usage": "内部已有天空照片，不是空白相框",
+      "keywords": [
+        "爱心",
+        "心形相框",
+        "天空",
+        "情侣",
+        "纪念"
+      ],
+      "url": "https://i.urusai.cc/GkPWd.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000016",
+      "name": "蓝白格纹蝴蝶结雏菊花束",
+      "subcategory": "花卉装饰",
+      "description": "多枝白色雏菊风格小花，黄色花心，绿色长茎由蓝白格纹蝴蝶结固定；品种未核实。",
+      "colors": "白、浅黄、蓝、绿",
+      "styles_and_moods": "田园风、学院风、韩系手账",
+      "applicable_themes": [
+        "校园",
+        "田园",
+        "花店",
+        "春日"
+      ],
+      "applicable_components": [
+        "活动页",
+        "个人档案",
+        "任务卡"
+      ],
+      "recommended_usage": "搭配浅绿或蓝白底色，保留完整轮廓",
+      "keywords": [
+        "雏菊风格",
+        "小白花",
+        "格纹",
+        "花束",
+        "春日"
+      ],
+      "url": "https://i.urusai.cc/oCGhL.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000017",
+      "name": "雾霾蓝韩文手写纸片",
+      "subcategory": "文字贴纸",
+      "description": "横向蓝色便签，多行浅色手写韩文，不规则纸边呈日记撕纸感。",
+      "colors": "雾霾蓝、灰蓝、白",
+      "styles_and_moods": "复古纸张、韩系手写",
+      "applicable_themes": [
+        "校园",
+        "文学社",
+        "日记",
+        "恋爱"
+      ],
+      "applicable_components": [
+        "横向卡片",
+        "日记标题",
+        "个人主页"
+      ],
+      "recommended_usage": "作为拼贴装饰，不承载正文；韩文语义未核实",
+      "keywords": [
+        "韩文",
+        "蓝纸",
+        "横向便签",
+        "撕纸",
+        "文学"
+      ],
+      "url": "https://i.urusai.cc/jOcAi.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000018",
+      "name": "海天风景三格复古胶卷",
+      "subcategory": "相框装饰",
+      "description": "黑色纵向胶片框内排列天空与海面照片，可见白云、蓝天、水面与地平线，边缘有齿孔。",
+      "colors": "海蓝、天蓝、白、黑",
+      "styles_and_moods": "旅行摄影、复古电影纪实",
+      "applicable_themes": [
+        "海滨旅行",
+        "青春回忆",
+        "毕业"
+      ],
+      "applicable_components": [
+        "相册",
+        "剧情回忆",
+        "场景介绍"
+      ],
+      "recommended_usage": "侧边装饰，较纯天空胶卷更侧重海洋",
+      "keywords": [
+        "胶卷",
+        "海洋",
+        "地平线",
+        "旅行",
+        "夏天"
+      ],
+      "url": "https://i.urusai.cc/a3I7R.png",
+      "format": "png"
+    },
+    {
+      "id": "IMG-000019",
+      "name": "蓝窗绿植复古建筑照片",
+      "subcategory": "风景贴纸",
+      "description": "略倾斜建筑照片，以浅色外墙、蓝窗与自然绿植为主，具有街巷生活感。",
+      "colors": "米灰、复古蓝、绿",
+      "styles_and_moods": "建筑摄影、复古旅行",
+      "applicable_themes": [
+        "小镇",
+        "海滨城市",
+        "现代日常"
+      ],
+      "applicable_components": [
+        "地图地点",
+        "住宅档案",
+        "商店介绍",
+        "朋友圈"
+      ],
+      "recommended_usage": "作为场景插图，搭配自然色系",
+      "keywords": [
+        "蓝窗",
+        "建筑",
+        "绿植",
+        "街巷",
+        "小镇",
+        "旅行"
+      ],
+      "url": "https://i.urusai.cc/jNcwr.png",
+      "format": "png"
+    }
+  ]
+}
