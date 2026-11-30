@@ -4,7 +4,7 @@
   "category": "表情包素材",
   "series": "猫猫聊天表情包",
   "provider": "URUSAI",
-  "count": 18,
+  "count": 10,
   "source_note": "按用户截图及有序链接登记。名称为语义化拟名，非原始文件名。部分文字模糊，表达含义及调用条件为建议；相似图保留独立链接，未核实原图是否相同或外链加载。",
   "items": [
     {
@@ -64,20 +64,6 @@
       "avoid_context": "真实严重痛苦需文字关怀"
     },
     {
-      "id": "EMO-000041",
-      "name": "生活欺负我",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/66z5C.jpg",
-      "format": "jpg",
-      "description": "两只浅棕色动物近距离接触，一方压向另一方，画面分别标注生活和我。",
-      "meaning": "被生活压制、疲惫、自嘲",
-      "trigger_context": "吐槽工作学习或日常琐事",
-      "intensity": "中高",
-      "suitable_relationships": "好友、熟人、恋人",
-      "suitable_personalities": "自嘲、幽默",
-      "avoid_context": "真实暴力或危机"
-    },
-    {
       "id": "EMO-000042",
       "name": "被窝里委屈猫",
       "emotion": "委屈",
@@ -92,20 +78,6 @@
       "avoid_context": "严肃倾诉时不宜只发表情"
     },
     {
-      "id": "EMO-000043",
-      "name": "条纹被窝里的呆猫",
-      "emotion": "搞怪",
-      "url": "https://i.urusai.cc/92JuZ.jpg",
-      "format": "jpg",
-      "description": "灰调猫咪躺在条纹织物中，眼部有明显浅色圆形效果，上方文字模糊。",
-      "meaning": "呆住、搞怪、抽象反应",
-      "trigger_context": "熟人无厘头闲聊或吐槽",
-      "intensity": "中",
-      "suitable_relationships": "好友、熟人",
-      "suitable_personalities": "抽象、搞笑",
-      "avoid_context": "原文不清，不用于精确语义回复"
-    },
-    {
       "id": "EMO-000044",
       "name": "被生活压扁了 A",
       "emotion": "生活吐槽",
@@ -114,20 +86,6 @@
       "description": "白色幼猫坐在浅蓝织物上，背景有藤编纹理，底部疑似被生活压扁了。",
       "meaning": "疲惫、被生活拿捏、卖惨",
       "trigger_context": "吐槽学习工作压力或小挫折",
-      "intensity": "中",
-      "suitable_relationships": "好友、熟人、恋人",
-      "suitable_personalities": "自嘲、可爱",
-      "avoid_context": "真实危机"
-    },
-    {
-      "id": "EMO-000045",
-      "name": "被生活压扁了 B",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/CuLfE.jpg",
-      "format": "jpg",
-      "description": "与上一张构图高度相似，白色幼猫坐在浅蓝织物上，底部白字。",
-      "meaning": "疲惫、无奈、卖惨",
-      "trigger_context": "日常压力吐槽或玩笑式求安慰",
       "intensity": "中",
       "suitable_relationships": "好友、熟人、恋人",
       "suitable_personalities": "自嘲、可爱",
@@ -162,20 +120,6 @@
       "avoid_context": "严肃交流"
     },
     {
-      "id": "EMO-000048",
-      "name": "被生活扼住了咽喉",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/VOfCx.jpg",
-      "format": "jpg",
-      "description": "深色背景中浅色圆脸猫咪近景，底部可见被生活扼住了咽喉一类文案。",
-      "meaning": "压力、窒息式自嘲、无奈",
-      "trigger_context": "遇到麻烦、任务多、玩笑式崩溃",
-      "intensity": "高",
-      "suitable_relationships": "好友、熟人",
-      "suitable_personalities": "自嘲、吐槽",
-      "avoid_context": "真实呼吸困难或严重危机"
-    },
-    {
       "id": "EMO-000049",
       "name": "被生活击倒在地",
       "emotion": "生活吐槽",
@@ -188,62 +132,6 @@
       "suitable_relationships": "好友、熟人、恋人",
       "suitable_personalities": "幽默、自嘲",
       "avoid_context": "真实伤害或重大挫折"
-    },
-    {
-      "id": "EMO-000050",
-      "name": "猫猫被生活拿捏",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/0R1Ud.jpg",
-      "format": "jpg",
-      "description": "黑白猫被人托抱，前方有蓝色物件，底部红色多行文字不清。",
-      "meaning": "无奈、被动、生活吐槽",
-      "trigger_context": "小事不顺、熟人间夸张诉苦",
-      "intensity": "中",
-      "suitable_relationships": "好友、熟人",
-      "suitable_personalities": "搞怪、自嘲",
-      "avoid_context": "不将模糊文案当原话"
-    },
-    {
-      "id": "EMO-000051",
-      "name": "被生活掐住了脉搏",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/XpU8V.jpg",
-      "format": "jpg",
-      "description": "浅色猫咪仰头，近景可见人手，底部配有被生活掐住了脉搏一类字样。",
-      "meaning": "压力、被拿捏、无奈",
-      "trigger_context": "日常琐事造成疲惫时自嘲",
-      "intensity": "中高",
-      "suitable_relationships": "好友、熟人",
-      "suitable_personalities": "吐槽、抽象",
-      "avoid_context": "真实伤害或健康危机"
-    },
-    {
-      "id": "EMO-000052",
-      "name": "被生活磨平了棱角",
-      "emotion": "生活吐槽",
-      "url": "https://i.urusai.cc/HP9cs.jpg",
-      "format": "jpg",
-      "description": "白色猫咪被人抱住或托着，两侧有人手，底部绿色描边文字较模糊。",
-      "meaning": "疲惫、无奈、生活压力",
-      "trigger_context": "抱怨工作学习或日常不顺",
-      "intensity": "中高",
-      "suitable_relationships": "好友、熟人",
-      "suitable_personalities": "自嘲、冷幽默",
-      "avoid_context": "具体原文待核实；真实痛苦需认真回应"
-    },
-    {
-      "id": "EMO-000053",
-      "name": "比划比划？",
-      "emotion": "调皮挑衅",
-      "url": "https://i.urusai.cc/vSEjQ.jpg",
-      "format": "jpg",
-      "description": "低清灰调猫咪画面，前肢姿势像在比划，底部写有比划比划？。",
-      "meaning": "不服、玩笑挑战、互怼",
-      "trigger_context": "熟人之间斗嘴、游戏挑战",
-      "intensity": "中",
-      "suitable_relationships": "熟悉好友、恋人",
-      "suitable_personalities": "嘴欠、好胜、搞怪",
-      "avoid_context": "真实冲突、威胁或对方已生气"
     },
     {
       "id": "EMO-000054",
