@@ -1,0 +1,128 @@
+{
+  "id": "MUSIC-002",
+  "name": "史诗与宿命系列",
+  "category": "音频素材",
+  "subcategory": "背景音乐",
+  "provider": "URUSAI",
+  "source_note": "根据用户截图登记；重复曲目已合并。风格及用途为建议，未试听或核验链接及使用授权；未知时长为null。",
+  "items": [
+    {
+      "id": "AUD-000006",
+      "title": "Legends Never Die",
+      "artist_version": "Against the Current",
+      "duration": "3:55",
+      "url": "https://i.urusai.cc/lw71j.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "热血",
+        "竞技",
+        "史诗"
+      ],
+      "suggested_uses": [
+        "电竞",
+        "战斗"
+      ]
+    },
+    {
+      "id": "AUD-000007",
+      "title": "Cornfield Chase",
+      "artist_version": "Hans Zimmer",
+      "duration": "2:06",
+      "url": "https://i.urusai.cc/ChT1X.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "星际",
+        "探索",
+        "希望"
+      ],
+      "suggested_uses": [
+        "星际开场"
+      ]
+    },
+    {
+      "id": "AUD-000008",
+      "title": "Take Me To Church",
+      "artist_version": "Hozier",
+      "duration": null,
+      "url": "https://i.urusai.cc/EUMDk.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "信仰",
+        "禁忌",
+        "暗黑"
+      ],
+      "suggested_uses": [
+        "哥特",
+        "宿命"
+      ]
+    },
+    {
+      "id": "AUD-000009",
+      "title": "The Ludlows",
+      "artist_version": "James Horner",
+      "duration": "5:40",
+      "url": "https://i.urusai.cc/wfWu4.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "怀旧",
+        "离别",
+        "温柔"
+      ],
+      "suggested_uses": [
+        "回忆",
+        "剧情片尾"
+      ]
+    },
+    {
+      "id": "AUD-000010",
+      "title": "Way Down We Go",
+      "artist_version": "KALEO",
+      "duration": "3:39",
+      "url": "https://i.urusai.cc/MuRKo.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "压迫",
+        "暗黑",
+        "宿命"
+      ],
+      "suggested_uses": [
+        "悬疑",
+        "废土"
+      ]
+    },
+    {
+      "id": "AUD-000011",
+      "title": "In The End",
+      "artist_version": "Tommee Profitt、Fleurie、Jung Youth",
+      "duration": "3:54",
+      "url": "https://i.urusai.cc/2zckD.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "悲壮",
+        "挣扎",
+        "末世"
+      ],
+      "suggested_uses": [
+        "末世",
+        "无限流"
+      ]
+    },
+    {
+      "id": "AUD-000012",
+      "title": "Rubia",
+      "artist_version": "周深",
+      "duration": "3:14",
+      "url": "https://i.urusai.cc/fxYr0.mp3",
+      "format": "mp3",
+      "suggested_tags": [
+        "救赎",
+        "牺牲",
+        "治愈"
+      ],
+      "suggested_uses": [
+        "情感剧情",
+        "片尾"
+      ]
+    }
+  ]
+}
